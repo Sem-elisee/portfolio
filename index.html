@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sem Elisée Guibe — Data & Software Engineer</title>
+    <meta name="description" content="Portfolio de Sem Elisée Guibe, Data & Software Engineer à Abidjan : bases de données Oracle, SQL Server, PostgreSQL, data engineering, Power BI, API Node.js / TypeScript et applications React." />
+    <meta name="author" content="Sem Elisée Guibe" />
+    <meta name="theme-color" content="#05070d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sem Elisée Guibe — Data & Software Engineer" />
+    <meta property="og:description" content="Data & Software Engineer à Abidjan. Des systèmes de données fiables et les applications qui les exploitent : Oracle, SQL Server, PostgreSQL, Power BI, Node.js, TypeScript, React." />
+    <meta property="og:image" content="https://sem-elisee.github.io/portfolio/photo.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2338bdf8'/><stop offset='1' stop-color='%23a78bfa'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='%2305070d'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='800' text-anchor='middle' fill='url(%23g)'>SG</text></svg>" />
+    <script>
+      // Intro jouée une seule fois par session, et jamais sur un lien direct vers une section
+      try {
+        if (sessionStorage.getItem("sg-intro") || location.hash.length > 1) document.documentElement.classList.add("no-intro");
+      } catch (e) {}
+    </script>
+    <style>.no-intro #intro{display:none}</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-DzFxDb7j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-yjINhZhw.css">
+  </head>
+  <body class="bg-ink font-sans text-muted antialiased">
+    <!-- Écran d'introduction (affiché avant le chargement du JS) -->
+    <div id="intro" class="fixed inset-0 z-[100] flex cursor-pointer flex-col items-center justify-center overflow-hidden text-white" aria-hidden="true">
+      <div id="intro-bg" class="pointer-events-none absolute inset-0 bg-ink">
+        <div id="intro-log" class="absolute inset-0 px-6 font-mono text-[11px] leading-5 text-sky-300/15 sm:text-xs"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,#05070d_25%,transparent_75%)]"></div>
+      </div>
+      <div class="relative flex flex-col items-center px-4 text-center">
+        <!-- Monogramme SG élastique : il rebondit, se tord, puis va se placer dans l en-tête -->
+        <svg id="intro-logo" viewBox="0 0 400 230" class="w-[min(70vw,400px)] overflow-visible" role="img" aria-label="SG">
+          <defs>
+            <linearGradient id="sg-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7dd3fc" />
+              <stop offset="0.45" stop-color="#38bdf8" />
+              <stop offset="1" stop-color="#a78bfa" />
+            </linearGradient>
+            <filter id="sg-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="8" result="b" />
+              <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#sg-glow)" font-family="Geist, Inter, Arial, sans-serif" font-weight="600" font-size="210" text-anchor="middle">
+            <g class="sg-letter" data-letter="S" opacity="0"><text x="112" y="185" fill="url(#sg-grad)">S</text></g>
+            <g class="sg-letter" data-letter="G" opacity="0"><text x="290" y="185" fill="url(#sg-grad)">G</text></g>
+          </g>
+        </svg>
+        <div id="intro-meta" class="flex flex-col items-center">
+          <p id="intro-role" class="mt-5 font-mono text-xs uppercase tracking-[0.35em] text-sky-300 opacity-0 transition-opacity duration-500">Data &amp; Software Engineer</p>
+          <div class="mt-10 h-px w-56 overflow-hidden bg-white/10 sm:w-72">
+            <div id="intro-bar" class="h-full w-0 bg-gradient-to-r from-sky-400 to-violet-400"></div>
+          </div>
+          <p class="mt-4 font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">Cliquer ou appuyer sur une touche pour passer</p>
+        </div>
+      </div>
+    </div>
+    <div id="app"></div>
+  </body>
+</html>
